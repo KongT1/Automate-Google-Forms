@@ -16,4 +16,15 @@ public class Wrappers {
     /*
      * Write your selenium wrappers here
      */
+    public static void Navigate(ChromeDriver driver,String url){
+        driver.get(url);
+    }
+
+    public static void Enter(WebElement elt,String text){
+        elt.sendKeys(text);
+    }
+
+    public static void click(WebElement elt){
+        elt.click();
+    }
 }
